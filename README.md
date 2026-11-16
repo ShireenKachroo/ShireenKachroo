@@ -1,25 +1,22 @@
+
 <h1 align="center">Hi 👋, I'm Shireen Kachroo</h1>
 
 <p align="center">
-  B.Tech CSE Student @ JIIT <br>
-  Interested in Software Development, Machine Learning, Data Analytics, and System-Oriented Problem Solving
+  B.Tech CSE Student @ JIIT Noida | 2027
+  <br>
+  Interested in Backend Engineering, Applied AI/ML, and Building Scalable Systems
 </p>
 
 ---
 
-<div align="center">
-  <img width="200" height="200" alt="profile" src="https://github.com/user-attachments/assets/a955baeb-369b-4455-9a2a-7fc8cb5b6882" />
-</div>
-
 ## About Me
 
-- I’m a Computer Science student with a strong interest in problem-solving, system design concepts, and data-driven applications.
-- My core foundation lies in **C++, DSA, DBMS, OOP, and Operating Systems**, along with hands-on experience in Machine Learning and Data Analytics.
-- I enjoy building projects that combine analytical thinking with practical implementation ranging from query optimization systems to NLP and Social Network Analysis-based applications.
-- Alongside development, I actively solve DSA problems and continuously explore how scalable and efficient systems are designed internally.
-- I also write technical blogs on Medium to simplify concepts and strengthen my own understanding through structured learning.
+- Computer Science student interested in **backend development, problem-solving, and system design**.
+- Building a strong foundation in **C++, Data Structures & Algorithms, DBMS, OOP, and Operating Systems**, while exploring applied Machine Learning and AI.
+- Enjoy working on projects that combine analytical thinking with practical problem-solving, from SQL query optimization to NLP and agentic AI applications.
+- Actively practice DSA, explore how software systems are designed, and write technical blogs to document and strengthen my understanding.
 
-<img src = "https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+---
 
 ## Skills & Tools
 
@@ -52,8 +49,20 @@
     <td><b>Databases & Data Platforms</b></td>
     <td>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/-MongoDB-13aa52?style=for-the-badge&logo=mongodb&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MongoDB-13aa52?style=for-the-badge&logo=mongodb&logoColor=white"/>
       <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>AI & LLM Engineering</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Generative_AI-8E75B2?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/MCP-555555?style=for-the-badge"/>
     </td>
   </tr>
 
@@ -64,7 +73,6 @@
       <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
       <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
       <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
     </td>
   </tr>
 
@@ -73,6 +81,7 @@
     <td>
       <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
       <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
     </td>
   </tr>
 
@@ -81,36 +90,48 @@
     <td>
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
     </td>
   </tr>
 </table>
 
+---
+
+## Technical Writing
+
+I write about programming, data structures, machine learning, and concepts I'm exploring along my learning journey.
+
+<a href="https://medium.com/@kachrooshireen3" target="_blank">
+  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
+</a>
+
+---
+
 ## GitHub Stats
 
-<p align>
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=ShireenKachroo&show_icons=true" height="165">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ShireenKachroo&layout=compact" height="165">
+<p>
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=ShireenKachroo&show_icons=true&theme=transparent" height="165" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ShireenKachroo&layout=compact&theme=transparent" height="165" alt="Top Languages"/>
 </p>
 
-<img src = "https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+---
 
 ## Connect With Me
 
 <p align="left">
   <a href="mailto:kachrooshireen3@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg" width="42" height="42"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg" width="38" height="38" alt="Email"/>
   </a>&nbsp;&nbsp;&nbsp;
 
   <a href="https://www.linkedin.com/in/shireen-kachroo" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="42" height="42"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="38" height="38" alt="LinkedIn"/>
   </a>&nbsp;&nbsp;&nbsp;
 
   <a href="https://github.com/ShireenKachroo" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="42" height="42"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="38" height="38" alt="GitHub"/>
   </a>
 </p>
 
 <p>
-  Open to Software Development, Machine Learning, and Data Analytics opportunities and collaborations.
+  Always open to learning, building, and collaborating on interesting projects.
 </p>
