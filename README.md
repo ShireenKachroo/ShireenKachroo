@@ -133,5 +133,9 @@ I write about programming, data structures, machine learning, and concepts I'm e
 </p>
 
 <p>
+  Portfolio: <a href = "https://shireenkachroo.github.io/Portfolio/" target = "_blank">Shireen Kachroo</a>
+</p>
+
+<p>
   Always open to learning, building, and collaborating on interesting projects.
 </p>
